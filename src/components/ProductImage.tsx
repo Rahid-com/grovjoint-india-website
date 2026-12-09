@@ -9,12 +9,24 @@ type ProductImageProps = {
   minHeight?: number;
 };
 
+const pngProducts = [
+  'GJET17S',
+  'GJF14PN',
+  'GJFA19A',
+  'GJFA19P',
+  'GJFL14A',
+];
+
 export default function ProductImage({
   model,
   name,
   minHeight = 230
 }: ProductImageProps) {
   const [imageFailed, setImageFailed] = useState(false);
+
+  const extension = pngProducts.includes(model.toUpperCase())
+    ? 'png'
+    : 'jpg';
 
   return (
     <div
@@ -33,7 +45,7 @@ export default function ProductImage({
     >
       {!imageFailed ? (
         <img
-          src={`/images/products/${model}.jpg`}
+          src={`/images/products/${model}.${extension}`}
           alt={`${name} - ${model}`}
           onError={() => setImageFailed(true)}
           style={{
