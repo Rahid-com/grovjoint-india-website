@@ -17,6 +17,10 @@ const pngProducts = [
   'GJFL14A',
 ];
 
+const jpegProducts = [
+  'GJQRC19',
+];
+
 export default function ProductImage({
   model,
   name,
@@ -24,7 +28,11 @@ export default function ProductImage({
 }: ProductImageProps) {
   const [imageFailed, setImageFailed] = useState(false);
 
-  const extension = pngProducts.includes(model.toUpperCase())
+  const productModel = model.toUpperCase();
+
+  const extension = jpegProducts.includes(productModel)
+    ? 'jpeg'
+    : pngProducts.includes(productModel)
     ? 'png'
     : 'jpg';
 
