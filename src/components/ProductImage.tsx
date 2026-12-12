@@ -20,6 +20,7 @@ const pngProducts = [
 const jpegProducts = [
   'GJQRC19',
   'GJMT13U',
+  'GJQFC29',
   
 ];
 
