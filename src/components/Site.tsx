@@ -41,7 +41,7 @@ const productCategories = [
   },
   {
     name: 'Flanges',
-    image: '/images/products/GJFA19A.jpg',
+    image: '/images/products/GJFA19P.png',
   },
   {
     name: 'End Caps',
