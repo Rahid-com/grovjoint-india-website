@@ -3987,3 +3987,222 @@ body {
     display: block;
   }
 }
+/* ==========================================
+   GROVJOINT INDIA - GLOBAL HOVER SYSTEM
+   Apply consistent effects across all pages
+========================================== */
+
+/* Smooth transitions for all interactive cards */
+.glass-card,
+.product-card,
+.product-card-link,
+.certificate,
+.contact-card,
+.stat,
+.feature-item,
+.available-size-chip,
+.product-category-card,
+.global-distributor-card,
+.global-distributor-card-new,
+.client-logo-card,
+.home-client-logo-card,
+.global-client-card,
+.home-client-card {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+}
+
+/* Universal card hover effect */
+.glass-card:hover,
+.product-card:hover,
+.product-card-link:hover,
+.certificate:hover,
+.contact-card:hover,
+.stat:hover,
+.feature-item:hover,
+.available-size-chip:hover,
+.product-category-card:hover,
+.global-distributor-card:hover,
+.global-distributor-card-new:hover,
+.client-logo-card:hover,
+.home-client-logo-card:hover,
+.global-client-card:hover,
+.home-client-card:hover {
+  transform: translateY(-7px);
+  border-color: #E87526;
+  box-shadow: 0 15px 32px rgba(20, 43, 69, 0.14);
+}
+
+/* Highlight headings when hovering over cards */
+.glass-card:hover h3,
+.product-card:hover h3,
+.certificate:hover h3,
+.contact-card:hover h3,
+.stat:hover strong,
+.feature-item:hover,
+.product-category-card:hover h3,
+.global-distributor-card:hover h3,
+.global-distributor-card-new:hover h3 {
+  color: #E87526;
+}
+
+/* Product image zoom */
+.product-card .product-visual img {
+  transition: transform 0.35s ease;
+}
+
+.product-card:hover .product-visual img {
+  transform: scale(1.06);
+}
+
+/* Product category image zoom */
+.product-category-card .category-image img {
+  transition: transform 0.35s ease;
+}
+
+.product-category-card:hover .category-image img {
+  transform: scale(1.09);
+}
+
+/* Certificate image zoom */
+.certificate img {
+  transition: transform 0.35s ease;
+}
+
+.certificate:hover img {
+  transform: scale(1.035);
+}
+
+/* Navigation links */
+.nav-links a:not(.nav-cta) {
+  transition: color 0.25s ease;
+}
+
+/* Buttons */
+.button,
+.nav-cta,
+.button-outline {
+  transition: all 0.3s ease;
+}
+
+.button:hover,
+.nav-cta:hover,
+.button-outline:hover {
+  transform: translateY(-3px);
+}
+
+/* Contact links */
+.contact-line a {
+  transition: color 0.25s ease;
+}
+
+.contact-line a:hover {
+  color: #E87526;
+}
+
+/* Keyboard accessibility */
+.glass-card:focus-visible,
+.product-card-link:focus-visible,
+.certificate:focus-visible,
+.contact-card:focus-visible,
+.button:focus-visible,
+.nav-cta:focus-visible {
+  outline: 3px solid #E87526;
+  outline-offset: 4px;
+}
+
+/* Mobile devices: no forced hover movement */
+@media (hover: none) {
+  .glass-card:hover,
+  .product-card:hover,
+  .product-card-link:hover,
+  .certificate:hover,
+  .contact-card:hover,
+  .stat:hover,
+  .feature-item:hover,
+  .available-size-chip:hover,
+  .product-category-card:hover,
+  .global-distributor-card:hover,
+  .global-distributor-card-new:hover,
+  .client-logo-card:hover,
+  .home-client-logo-card:hover,
+  .global-client-card:hover,
+  .home-client-card:hover {
+    transform: none;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .glass-card,
+  .product-card,
+  .product-card-link,
+  .certificate,
+  .contact-card,
+  .stat,
+  .feature-item,
+  .available-size-chip,
+  .product-category-card,
+  .global-distributor-card,
+  .global-distributor-card-new,
+  .client-logo-card,
+  .home-client-logo-card,
+  .global-client-card,
+  .home-client-card {
+    transition: none;
+  }
+}
+/* ==========================================
+   GLOBAL HEADING HOVER EFFECT - ALL PAGES
+========================================== */
+
+main h1,
+main h2,
+main h3,
+main h4,
+.page-hero h1,
+.hero h1,
+.section-head h2 {
+  display: inline-block;
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease,
+    text-shadow 0.3s ease;
+}
+
+/* Heading popup and highlight */
+main h1:hover,
+main h2:hover,
+main h3:hover,
+main h4:hover,
+.page-hero h1:hover,
+.hero h1:hover,
+.section-head h2:hover {
+  transform: translateY(-5px);
+  color: #E87526;
+  text-shadow: 0 5px 15px rgba(232, 117, 38, 0.15);
+}
+
+/* Smooth heading transitions */
+main h1,
+main h2,
+main h3,
+main h4 {
+  cursor: default;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  main h1,
+  main h2,
+  main h3,
+  main h4,
+  .page-hero h1,
+  .hero h1,
+  .section-head h2 {
+    transition: none;
+  }
+}
