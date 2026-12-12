@@ -19,6 +19,7 @@ const pngProducts = [
 
 const jpegProducts = [
   'GJQRC19',
+  'GJMT13U',
 ];
 
 export default function ProductImage({
