@@ -21,6 +21,7 @@ const jpegProducts = [
   'GJQRC19',
   'GJMT13U',
   'GJQFC29',
+  'GJCP55T',
   
 ];
 
