@@ -1,11 +1,73 @@
-
 import type { Metadata } from "next";
 import "./globals.css";
 
+const siteUrl = "https://grovejointindia.com";
+
 export const metadata: Metadata = {
-  title: "Grovjoint India | Ductile Iron Grooved Pipe Fittings",
+  metadataBase: new URL(siteUrl),
+
+  title: {
+    default: "Grovjoint India | Ductile Iron Grooved Pipe Fittings Manufacturer",
+    template: "%s | Grovjoint India",
+  },
+
   description:
-    "Grovjoint India manufactures and supplies ductile iron grooved fittings, couplings and flanges for infrastructure and piping systems.",
+    "Grovjoint India manufactures and supplies ductile iron grooved pipe fittings, couplings, flanged fittings and flanges for industrial, infrastructure and fire protection piping systems.",
+
+  applicationName: "Grovjoint India",
+
+  keywords: [
+    "Grovjoint India",
+    "ductile iron pipe fittings manufacturer",
+    "grooved pipe fittings manufacturer",
+    "ductile iron couplings",
+    "grooved fittings supplier India",
+    "grooved flanges",
+    "flanged pipe fittings",
+    "DI pipe fittings exporter",
+    "fire protection pipe fittings",
+  ],
+
+  authors: [{ name: "Grovjoint India" }],
+  creator: "Grovjoint India",
+  publisher: "Grovjoint India",
+
+  alternates: {
+    canonical: "/",
+  },
+
+  openGraph: {
+    title: "Grovjoint India | Ductile Iron Grooved Pipe Fittings",
+    description:
+      "Explore Grovjoint India's range of ductile iron grooved fittings, couplings and flanges.",
+    url: siteUrl,
+    siteName: "Grovjoint India",
+    locale: "en_IN",
+    type: "website",
+    images: [
+      {
+        url: "/images/grovjoint-logo.png",
+        alt: "Grovjoint India Pipe Fittings",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Grovjoint India | Ductile Iron Grooved Pipe Fittings",
+    description:
+      "Manufacturer and supplier of ductile iron grooved fittings, couplings and flanges.",
+    images: ["/images/grovjoint-logo.png"],
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+    },
+  },
 
   icons: {
     icon: "/images/grovjoint-logo.png",

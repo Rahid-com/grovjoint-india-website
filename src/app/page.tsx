@@ -11,6 +11,26 @@ import {
 } from 'lucide-react';
 import { Shell } from '@/components/Site';
 import HeroSlider from '@/components/HeroSlider';
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Ductile Iron Pipe Fittings Manufacturer in India",
+description:
+  "Grovjoint India manufactures and supplies ductile iron grooved pipe fittings, couplings, elbows, tees, reducers and flanges for industrial, infrastructure and fire protection applications.",
+  alternates: {
+    canonical: "https://grovejointindia.com/",
+  },
+
+  openGraph: {
+    title: "Grovjoint India | Ductile Iron Pipe Fittings",
+    description:
+      "Explore Grovjoint India's ductile iron grooved fittings, couplings and flanges for industrial and fire protection piping systems.",
+    url: "https://grovejointindia.com/",
+    siteName: "Grovjoint India",
+    type: "website",
+    images: ["/images/grovjoint-logo.png"],
+  },
+};
 
 export default function Home() {
   return (
@@ -86,20 +106,23 @@ export default function Home() {
 
     <div className="cards">
 
-      {/* Couplings */}
-      <div className="glass-card product-category-card">
-        <div className="category-image">
-          <img src="/images/products/GJRC50G.jpg" alt="Grooved pipe coupling" />
-        </div>
-        <h3>Couplings</h3>
-        <p>
-          Explore individual product models, catalogue references
-          and available technical details.
-        </p>
-        <Link className="text-link" href="/products">
-          Explore range <ArrowUpRight size={14} />
-        </Link>
-      </div>
+ {/* Couplings */}
+<div className="glass-card product-category-card">
+  <div className="category-image coupling-category-image">
+    <img
+      src="/images/products/GJRC50G.jpg"
+      alt="Grooved pipe coupling"
+    />
+  </div>
+  <h3>Couplings</h3>
+  <p>
+    Explore individual product models, catalogue references
+    and available technical details.
+  </p>
+  <Link className="text-link" href="/products">
+    Explore range <ArrowUpRight size={14} />
+  </Link>
+</div>
 
       {/* Elbows */}
       <div className="glass-card product-category-card">
