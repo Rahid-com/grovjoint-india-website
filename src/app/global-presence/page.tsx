@@ -66,7 +66,7 @@ export default function Global() {
                   <div className="global-jad-contact">
                     <p>
                       Email: <a href="mailto:sale@jad.com.sa">
-                       sale@jad.com.sa
+                       sales@jad.com.sa
                       </a>
                     </p>
 
