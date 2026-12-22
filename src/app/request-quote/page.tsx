@@ -5,53 +5,34 @@ import { useState, type FormEvent } from 'react';
 import { Shell, PageHero } from '@/components/Site';
 
 export default function Quote() {
-  const [sent, setSent] = useState(false);
-  const [loading, setLoading] = useState(false);
   const [message, setMessage] = useState('');
-  const [reference, setReference] = useState('');
 
-  async function handleSubmit(e: FormEvent<HTMLFormElement>) {
+  function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-
-    setLoading(true);
-    setSent(false);
-    setMessage('');
 
     const form = e.currentTarget;
     const formData = new FormData(form);
+    const fields = [
+      ['Customer name', 'name'],
+      ['Company name', 'company'],
+      ['Email address', 'email'],
+      ['Phone / WhatsApp', 'phone'],
+      ['Country', 'country'],
+      ['Product family', 'productFamily'],
+      ['Model number', 'modelNumber'],
+      ['Required quantity', 'quantity'],
+      ['Project / technical requirements', 'requirements'],
+    ] as const;
+    const details = fields
+      .map(([label, key]) => `${label}: ${String(formData.get(key) || '').trim() || 'Not provided'}`)
+      .join('\n');
+    const subject = 'New Request for Quotation – Grovjoint India';
+    const mailto = `mailto:info@grovejointindia.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`New customer enquiry received\n\n${details}`)}`;
 
-    const data = Object.fromEntries(formData.entries());
-
-    try {
-      const response = await fetch('/api/rfq', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(data),
-      });
-
-      const result = await response.json();
-
-      if (!response.ok) {
-        throw new Error(result.message || 'Submission failed.');
-      }
-
-      setSent(true);
-      setReference(result.reference);
-      setMessage(result.message);
-      form.reset();
-
-    } catch (error) {
-      setSent(false);
-      setMessage(
-        error instanceof Error
-          ? error.message
-          : 'Something went wrong. Please try again.'
-      );
-    } finally {
-      setLoading(false);
-    }
+    window.location.href = mailto;
+    setMessage(
+      'Your email app should open with the enquiry addressed to info@grovejointindia.com. Please review it and press Send to complete your enquiry.'
+    );
   }
 
   return (
@@ -164,15 +145,9 @@ export default function Quote() {
             <button
               className="button"
               type="submit"
-              disabled={loading}
-              style={{
-                border: 0,
-                marginTop: 22,
-                cursor: loading ? 'wait' : 'pointer',
-                opacity: loading ? 0.6 : 1,
-              }}
+              style={{ border: 0, marginTop: 22 }}
             >
-              {loading ? 'Submitting...' : 'Submit enquiry'}
+              Submit enquiry
             </button>
 
             {message && (
@@ -182,11 +157,6 @@ export default function Quote() {
                 style={{ marginTop: 18 }}
               >
                 {message}
-                {sent && (
-                  <p>
-                    Your enquiry reference: <strong>{reference}</strong>
-                  </p>
-                )}
               </div>
             )}
           </form>
