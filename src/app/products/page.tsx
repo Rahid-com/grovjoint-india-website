@@ -28,7 +28,7 @@ export default function Products() {
     <Shell>
       <PageHero
         eyebrow="Product catalogue"
-        title="Grooved ductile iron product range."
+        title="Grooved Pipe Fittings and Industrial Grooved Products"
         copy="Explore the Grovjoint catalogue by product family. Model references and descriptions are based on the supplied 62-page company catalogue."
       />
 

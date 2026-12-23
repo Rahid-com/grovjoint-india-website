@@ -6,6 +6,28 @@ import { ArrowLeft } from 'lucide-react';
 import { Shell, PageHero } from '@/components/Site';
 import { products } from '@/lib/products';
 import { productSpecifications } from '@/lib/product-specifications';
+import type { Metadata } from 'next';
+
+export function generateMetadata({
+  params,
+}: {
+  params: { model: string };
+}): Metadata {
+  const product = products.find((item) => item.model.toLowerCase() === params.model);
+  if (!product) return { title: 'Product not found' };
+
+  const categoryKeyword = product.category === 'Couplings'
+    ? 'Grooved Coupling'
+    : product.category === 'Flanges & Adaptors'
+      ? 'Grooved Flange'
+      : 'Grooved Pipe Fitting';
+
+  return {
+    title: `${product.name} | ${categoryKeyword}`,
+    description: `${product.summary} Grovjoint India manufactures grooved ductile iron fittings for industrial piping systems. Model ${product.model}.`,
+    alternates: { canonical: `https://grovejointindia.com/products/${product.model.toLowerCase()}` },
+  };
+}
 
 export function generateStaticParams() {
   return products.map((p) => ({

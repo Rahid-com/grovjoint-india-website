@@ -14,17 +14,17 @@ import HeroSlider from '@/components/HeroSlider';
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Ductile Iron Pipe Fittings Manufacturer in India",
-description:
-  "Grovjoint India manufactures and supplies ductile iron grooved pipe fittings, couplings, elbows, tees, reducers and flanges for industrial, infrastructure and fire protection applications.",
+  title: "Grooved Fittings Manufacturer in India",
+  description:
+    "Grovjoint India is a grooved fittings manufacturer in India, supplying grooved pipe fittings, couplings, flanges, elbows, tees and reducers for industrial, infrastructure and fire protection applications.",
   alternates: {
     canonical: "https://grovejointindia.com/",
   },
 
   openGraph: {
-    title: "Grovjoint India | Ductile Iron Pipe Fittings",
+    title: "Grooved Fittings Manufacturer in India | Grovjoint India",
     description:
-      "Explore Grovjoint India's ductile iron grooved fittings, couplings and flanges for industrial and fire protection piping systems.",
+      "Explore grooved pipe fittings, couplings and flanges from Grovjoint India, a grooved fittings manufacturer in India.",
     url: "https://grovejointindia.com/",
     siteName: "Grovjoint India",
     type: "website",

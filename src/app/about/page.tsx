@@ -12,6 +12,14 @@ import {
 } from 'lucide-react';
 
 import { Shell, PageHero } from '@/components/Site';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Grooved Fittings Manufacturer in India',
+  description:
+    'Learn about Grovjoint India, a grooved fittings manufacturer in India producing ductile iron fittings, couplings and flanges for industrial piping systems.',
+  alternates: { canonical: 'https://grovejointindia.com/about' },
+};
 
 export default function About() {
   return (
@@ -20,7 +28,7 @@ export default function About() {
         {/* COMPANY INTRODUCTION */}
         <PageHero
           eyebrow="About Grovjoint India"
-          title="Connecting industries through dependable piping solutions."
+          title="A Grooved Fittings Manufacturer in India"
           copy="Grovjoint India Pipe Fittings focuses on ductile iron grooved fittings, couplings and flanged products for infrastructure, fire-protection and building-services applications."
         />
 

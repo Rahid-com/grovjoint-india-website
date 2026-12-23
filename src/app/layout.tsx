@@ -8,19 +8,25 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
   title: {
-    default: "Grovjoint India | Ductile Iron Grooved Pipe Fittings Manufacturer",
+    default: "Grooved Fittings Manufacturer in India | Grovjoint India",
     template: "%s | Grovjoint India",
   },
 
   description:
-    "Grovjoint India manufactures and supplies ductile iron grooved pipe fittings, couplings, flanged fittings and flanges for industrial, infrastructure and fire protection piping systems.",
+    "Grovjoint India manufactures grooved pipe fittings, couplings and flanges in India for industrial, infrastructure and fire protection piping systems. Explore our ductile iron product range.",
 
   applicationName: "Grovjoint India",
 
   keywords: [
     "Grovjoint India",
-    "ductile iron pipe fittings manufacturer",
     "grooved pipe fittings manufacturer",
+    "grooved fittings manufacturer in India",
+    "grooved fittings in India",
+    "grooved couplings manufacturer",
+    "grooved flanges manufacturer",
+    "industrial grooved fittings",
+    "grooved mechanical pipe fittings",
+    "ductile iron pipe fittings manufacturer",
     "ductile iron couplings",
     "grooved fittings supplier India",
     "grooved flanges",
@@ -38,9 +44,9 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "Grovjoint India | Ductile Iron Grooved Pipe Fittings",
+    title: "Grooved Fittings Manufacturer in India | Grovjoint India",
     description:
-      "Explore Grovjoint India's range of ductile iron grooved fittings, couplings and flanges.",
+      "Grovjoint India manufactures grooved pipe fittings, couplings and flanges for industrial, infrastructure and fire protection applications.",
     url: siteUrl,
     siteName: "Grovjoint India",
     locale: "en_IN",
@@ -55,9 +61,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Grovjoint India | Ductile Iron Grooved Pipe Fittings",
+    title: "Grooved Fittings Manufacturer in India | Grovjoint India",
     description:
-      "Manufacturer and supplier of ductile iron grooved fittings, couplings and flanges.",
+      "Manufacturer and supplier of grooved fittings, couplings and flanges in India, with a ductile iron product range.",
     images: ["/images/grovjoint-logo.png"],
   },
 

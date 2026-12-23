@@ -51,12 +51,12 @@ export default function HeroSlider() {
         </div>
 
         <h1>
-          Connections engineered for <span>confidence.</span>
+          Grooved fittings engineered for <span>confidence.</span>
         </h1>
 
         <p>
-          Grovjoint India Pipe Fittings delivers grooved ductile iron
-          fittings, couplings and flanges for infrastructure, fire
+          Grovjoint India is a grooved fittings manufacturer in India,
+          supplying ductile iron fittings, couplings and flanges for infrastructure, fire
           protection and building-services piping systems.
         </p>
 

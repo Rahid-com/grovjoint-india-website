@@ -1,6 +1,14 @@
 
 import {Shell,PageHero} from '@/components/Site';
 import {MapPin,Phone,Printer,Mail,Globe} from 'lucide-react';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Grooved Fittings Supplier in Tamil Nadu',
+  description:
+    'Contact Grovjoint India for grooved fittings, grooved couplings and ductile iron pipe fittings in Tamil Nadu and across India. Request product details or a quotation.',
+  alternates: { canonical: 'https://grovejointindia.com/contact' },
+};
 
 export default function Contact(){
   const map='https://www.google.com/maps?q=8.773072,78.040936&z=17&output=embed';
@@ -9,7 +17,7 @@ export default function Contact(){
     <Shell>
       <PageHero
         eyebrow="Contact Grovjoint India"
-        title="Let’s discuss your piping requirements."
+        title="Grooved Fittings Supplier in Tamil Nadu"
         copy="Reach our team for product information, technical queries, quotations and project enquiries."
       />
 
