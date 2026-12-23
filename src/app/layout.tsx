@@ -3,6 +3,23 @@ import Script from "next/script";
 import "./globals.css";
 
 const siteUrl = "https://grovejointindia.com";
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Grovjoint India Pipe Fittings",
+  url: siteUrl,
+  logo: `${siteUrl}/images/grovjoint-logo.png`,
+  email: "info@grovejointindia.com",
+  telephone: "+91-461-2900568",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "1st Floor, 4/28 E-2, K.M.A Warehousing Complex, Harbour Bye Pass Road",
+    addressLocality: "Tuticorin",
+    postalCode: "628006",
+    addressRegion: "Tamil Nadu",
+    addressCountry: "IN",
+  },
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -16,24 +33,6 @@ export const metadata: Metadata = {
     "Grovjoint India manufactures grooved pipe fittings, couplings and flanges in India for industrial, infrastructure and fire protection piping systems. Explore our ductile iron product range.",
 
   applicationName: "Grovjoint India",
-
-  keywords: [
-    "Grovjoint India",
-    "grooved pipe fittings manufacturer",
-    "grooved fittings manufacturer in India",
-    "grooved fittings in India",
-    "grooved couplings manufacturer",
-    "grooved flanges manufacturer",
-    "industrial grooved fittings",
-    "grooved mechanical pipe fittings",
-    "ductile iron pipe fittings manufacturer",
-    "ductile iron couplings",
-    "grooved fittings supplier India",
-    "grooved flanges",
-    "flanged pipe fittings",
-    "DI pipe fittings exporter",
-    "fire protection pipe fittings",
-  ],
 
   authors: [{ name: "Grovjoint India" }],
   creator: "Grovjoint India",
@@ -91,6 +90,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+        />
         {children}
         <Script id="google-tag-init" strategy="afterInteractive">
           {`

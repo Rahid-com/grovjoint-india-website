@@ -15,7 +15,7 @@ import { Shell, PageHero } from '@/components/Site';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Grooved Fittings Manufacturer in India',
+  title: 'About | Grooved Fittings Manufacturer in India',
   description:
     'Learn about Grovjoint India, a grooved fittings manufacturer in India producing ductile iron fittings, couplings and flanges for industrial piping systems.',
   alternates: { canonical: 'https://grovejointindia.com/about' },

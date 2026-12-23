@@ -3,6 +3,14 @@ import GlobalPresenceClientMarquee from '@/components/GlobalPresenceClientMarque
 import { Shell } from '@/components/Site';
 import { MapPin } from 'lucide-react';
 import ClientLogoMarquee from '@/components/ClientLogoMarquee';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Global Grooved Fittings Supply',
+  description:
+    'Learn about Grovjoint India’s global supply of grooved ductile iron fittings, couplings and flanges for piping projects.',
+  alternates: { canonical: 'https://grovejointindia.com/global-presence' },
+};
 
 export default function Global() {
   return (

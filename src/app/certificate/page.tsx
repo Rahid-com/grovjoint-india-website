@@ -1,6 +1,14 @@
 
 import Image from 'next/image';
 import { Shell, PageHero } from '@/components/Site';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Certifications for Grooved Pipe Fittings',
+  description:
+    'View Grovjoint India product and quality certifications for grooved ductile iron pipe fittings, couplings and flanges.',
+  alternates: { canonical: 'https://grovejointindia.com/certificate' },
+};
 
 const certs = [
   {
