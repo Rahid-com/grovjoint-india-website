@@ -21,7 +21,7 @@ export default function Contact(){
 
             <div className="contact-line">
               <MapPin/>
-              <span>2nd Floor, 4/28 E-2, K.M.A Warehousing Complex, Harbour Bye Pass Road,Tuticorin – 628006, Tamil Nadu, India.</span>
+              <span>1st Floor, 4/28 E-2, K.M.A Warehousing Complex, Harbour Bye Pass Road,Tuticorin – 628006, Tamil Nadu, India.</span>
             </div>
 
             <div className="contact-line">

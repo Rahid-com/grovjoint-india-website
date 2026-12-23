@@ -260,7 +260,7 @@ export function Footer() {
           <p>
             <MapPin />
             <span>
-              2nd Floor, 4/28 E-2, K.M.A Warehousing Complex,
+              1st Floor, 4/28 E-2, K.M.A Warehousing Complex,
               Harbour Bye Pass Road, Tuticorin– 628006,
               Tamil Nadu, India
             </span>
