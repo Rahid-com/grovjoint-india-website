@@ -21,7 +21,7 @@ export default function About() {
         <PageHero
           eyebrow="About Grovjoint India"
           title="Connecting industries through dependable piping solutions."
-          copy="Grovjoint India Pipe Fittings PVT LTD. focuses on ductile iron grooved fittings, couplings and flanged products for infrastructure, fire-protection and building-services applications."
+          copy="Grovjoint India Pipe Fittings focuses on ductile iron grooved fittings, couplings and flanged products for infrastructure, fire-protection and building-services applications."
         />
 
         {/* COMPANY PROFILE */}
@@ -36,7 +36,7 @@ export default function About() {
               </h2>
 
               <p>
-                At Grovjoint India Pipe Fittings Pvt. Ltd., we don’t just manufacture pipe fittings—we engineer the backbone of modern infrastructure. Specializing in high-performance ductile iron piping solutions, our products are built to thrive in the world’s most demanding environments, from high-pressure fire protection networks and commercial HVAC systems to heavy industrial and waterworks projects.
+                At Grovjoint India Pipe Fittings, we don’t just manufacture pipe fittings—we engineer the backbone of modern infrastructure. Specializing in high-performance ductile iron piping solutions, our products are built to thrive in the world’s most demanding environments, from high-pressure fire protection networks and commercial HVAC systems to heavy industrial and waterworks projects.
               </p>
 
               <p>

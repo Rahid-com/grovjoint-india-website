@@ -282,7 +282,7 @@ export default function Home() {
               </h2>
 
               <p>
-                Grovjoint India Pipe Fittings PVT LTD is based in Tuticorin,
+                Grovjoint India Pipe Fittings is based in Tuticorin,
                 Tamil Nadu. The catalogue also identifies a distributor
                 in Riyadh, Saudi Arabia: JAD Al Riyadh Trading Co. Ltd.
               </p>

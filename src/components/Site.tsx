@@ -90,7 +90,7 @@ export function Header() {
 
           <span>
             <b>GROVJOINT INDIA</b>
-            <small>PIPE FITTINGS PVT LTD</small>
+            <small>PIPE FITTINGS</small>
           </span>
         </Link>
 
@@ -217,7 +217,7 @@ export function Footer() {
 
             <span>
               <b>GROVJOINT INDIA</b>
-              <small>PIPE FITTINGS PVT LTD</small>
+              <small>PIPE FITTINGS</small>
             </span>
           </Link>
 
@@ -282,7 +282,7 @@ export function Footer() {
 
       <div className="container footer-bottom">
         <span>
-          © {new Date().getFullYear()} Grovjoint India Pipe Fittings PVT LTD.
+          © {new Date().getFullYear()} Grovjoint India Pipe Fittings.
           All rights reserved.
         </span>
 

@@ -16,7 +16,7 @@ export default function Contact(){
       <section className="section">
         <div className="container contact-grid">
           <div className="contact-card">
-            <div className="eyebrow">Grovjoint India Pipe Fittings PVT LTD </div>
+            <div className="eyebrow">Grovjoint India Pipe Fittings</div>
             <h2 style={{fontSize:30}}>Get in touch</h2>
 
             <div className="contact-line">
